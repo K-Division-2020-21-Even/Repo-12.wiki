@@ -25,4 +25,4 @@
 * Automatic 
 
 ### Problem Definition:
-Design a portable light weight squidbot it is able to imitate fish and runs on battery, Its volume should not exceed of 1.5ft*1.5ft*1.5ft and budget to build it is Rs.3000/-, Bot should be obstacle sensitive and change the direction accordingly by swimming.
+Design a portable lightweight robot fish that has the shape and locomotion of a living fish and runs on a battery, Its volume should not exceed of 1.5ft*1.5ft*1.5ft and the budget to build it is Rs.3000/-, Bot should be an obstacle sensitive and change the direction accordingly by swimming.
