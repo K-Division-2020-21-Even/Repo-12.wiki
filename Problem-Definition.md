@@ -1,11 +1,11 @@
 |SL.NO|Questions|Answers|Objective/Constraint/Function|
 |-----|---------|-------|-----------------------------|
 1|what is your budget?|3000|C
-2|What is the size of the modle?|it should not exceed 1.5ft*1.5ft*1.5ft|C
+2|What is the size of the model?|it should not exceed 1.5ft*1.5ft*1.5ft|C
 3|What should be its function?|Swimming|F
 4|which animal should it mimic?|fish|O
 5|what type of feature do you exept?|obstacle sensitive|F/O
-6|what should you want as energy source for bot?|battery|O
+6|what should you want as an energy source for the bot?|battery|O
 7|should the bot be portable|yes|O
 8|what is the Mode of operation?|automatic|F
 
