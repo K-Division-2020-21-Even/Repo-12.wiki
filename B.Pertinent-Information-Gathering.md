@@ -19,7 +19,7 @@
 |-----|--------------------|---------|-------------|
 |1|Arduino UNO|Read the signals from sensors and controls the other parts accordingly|https://dl.flipkart.com/dl/arduino-r3-smd-micro-controller-board-electronic-hobby-kit/p/itmf8ytxjwfsv666?pid=EHKF8YJ2MQFVZNHB&cmpid=product.share.pp|
 |2|Servo motors|Used to make the moments|https://dl.flipkart.com/dl/super-debug-5-pcs-sg90-tower-pro-micro-servo-motor-pack-5-control-electronic-hobby-kit/p/itm8c13609239ad8?pid=EHKFNZXBHGE69GGT&cmpid=product.share.pp|
-|3|Infrared sensors| Sense the obstacles ||
+|3|Infrared sensors| Sense the obstacles |https://www.amazon.in/xcluma-GP2Y0A21YK0F-2Y0A21-Analog-Distance/dp/B07178P595/ref=pd_sbs_1/262-6604182-9527704?pd_rd_w=6q5w3&pf_rd_p=950901b9-b71e-4c33-9fc5-41ec6db58ad1&pf_rd_r=E0NWBP1W1PJ05QJ1NQKE&pd_rd_r=b3f5250d-c808-4e4d-9b57-298756c0910f&pd_rd_wg=9T0hA&pd_rd_i=B07178P595&psc=1v|
 |4|LEDS| Acts as a indicators |https://dl.flipkart.com/dl/scriptronics-6-colour-led-diodes-lights-5mm-light-emitting-diode-lamp-assorted-kit-2pin-diffused-electronic-parts-arduino-120-pieces-educational-hobby/p/itm3386ff3cd0f36?pid=EHKG3E9C67Y8FE2A&cmpid=product.share.pp|
 |5|9V or 4 AA Batteries| Used to power bot |https://dl.flipkart.com/dl/geeta-enterprises-9-volts-hw-battery-connector-hi-watt-100-9v-long-life-pack-3/p/itmed0d6efcb8121?pid=ACCGYHYYVSMFGK6P&cmpid=product.share.pp|
 |6|Polystyrene| Used to make skeleton | Available in hardware shop|
